@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-29 18:14 UTC · Public site update
+
+<!-- loona-update:4697746b-5446-473e-af6e-162ba1678556 -->
+
+- **Movement preset.** Loona applied and verified an update at Backroom Studio.
+
 ## 2026-11-29 15:08 UTC · Public site update
 
 <!-- loona-update:811b314e-e803-468a-8ba0-821a4aa5fc8e -->
